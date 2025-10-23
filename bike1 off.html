@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style bike1 off.css" rel="stylesheet">
+    <title>SmartBike - Bike 1</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="sticker smartbike.png" alt="Logo de SmartBike"></div>
+        <p><b>Pédalez l'avenir : puissance électrique, liberté infinie</b></p>
+        <nav>
+            <ul>
+                <li><a href="page off acceuil.html">Accueil</a></li>
+                <li onmouseover="showSubmenu()">
+                    <a href="javascript:void(0)" id="toggleBikes">Nos vélos</a>
+                    <div id="tabBikes" class="tab-content" onmouseout="hideSubmenu()">
+                        <a href="bike1 off.html" target="_blank">Bike 1</a>
+                        <a href="bike22 off.html" target="_blank">Bike 22</a>
+                        <a href="bike1st off.html" target="_blank">Bike 1st</a>
+                        <a href="bike5 off.html" target="_blank">Bike 5</a>
+                    </div>
+                </li>
+                <li><a href="a propos off.html">À propos</a></li>
+                <li><a href="contact off.html">Contact</a></li>
+                <li><a href="panier.html">Panier</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+    <div class="content">
+        <section class="product-container">
+            <div class="image-container">
+                <img src="bike 1.jpg" alt="Bike 1">
+            </div>
+            <div class="text-container">
+                <h2>Bike 1</h2>
+                <h3 style="color:black; font-size: 35px;">1200€</h3>
+                <div class="commander">
+                    <h2>Commander</h2>
+                    <form class="order-form" action="#" method="post">
+                        <label for="taille">Choisissez votre taille :</label>
+                        <select name="taille" id="taille">
+                            <option value="taille1">M</option>
+                            <option value="taille2">S</option>
+                            <option value="taille3">L</option>
+                            <option value="taille4">XL</option>
+                        </select>
+                        <label for="color">Choisissez votre couleur :</label>
+                        <select name="color" id="color">
+                            <option value="black">Noir</option>
+                            <option value="blue">Bleu</option>
+                            <option value="white">Blanc</option>
+                            <option value="vert">Vert</option>
+                        </select>
+                        <button type="submit">Ajouter au panier</button>
+                    </form>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+    
+ 
+    <section style=" display: block; width:100% ;">
+        <div>
+        <h2 style="text-align: center;">Caractéristiques</h2>
+        <section style="display: flex; justify-content: space-evenly; align-items: flex-start; font-size: 15px; color: black;">
+                            <div style="text-align: left;">
+                                <img src="58890.png" alt="batterie" style="height: 100px; width: 100px;">
+                                <h3>Batterie</h3>
+                                <p>Lithium-ion 400 Wh</p>
+                            </div>
+                       
+                            <div style="text-align: center;">
+                                <img src="66163.png" alt="autonomie" style="height: 100px; width: 100px;">
+                                <h3>Autonomie</h3>
+                                <p>Jusqu'à 70 km</p>
+                            </div>
+                       
+                            <div style="text-align: right;">
+                                <img src="58890.png" alt="temps" style="height: 100px; width: 100px;">
+                                <h3>Temps de charge</h3>
+                                <p>Entre 4 à 5 heures</p>
+                               
+                            </div>
+        </section>
+    </section>
+    <section>
+        <h2 style="text-align: center;">Descriptions</h2>
+        <div class="description-box">
+            <p id="description">
+                Le <b>Bike 1</b> marque le début d'une véritable révolution dans le domaine de la mobilité électrique.
+                Conçu pour répondre aux besoins des citadins modernes, ce vélo électrique est bien plus qu’un simple moyen de transport :
+                il incarne une nouvelle manière de se déplacer, alliant praticité, durabilité et innovation.
+            </p>
+            <p id="description">
+                Doté d'une batterie <em>lithium-ion durable</em>, le <b>Bike 1</b> garantit une autonomie impressionnante, idéale pour les trajets quotidiens en ville ou des escapades plus longues.
+                Cette batterie de pointe se recharge rapidement, vous permettant de repartir à l’aventure sans attendre.
+            </p>
+            <p id="description">
+                Grâce à son moteur intégré, le <b>Bike 1</b> offre une assistance électrique fluide et puissante, permettant d’atteindre une vitesse maximale de <b>25 km/h</b> sans effort.
+                Son design soigné et moderne, avec des lignes épurées et des finitions haut de gamme, reflète une esthétique urbaine élégante.
+            </p>
+            <p id="description">
+                Conçu pour s’adapter parfaitement aux environnements urbains, ce vélo excelle aussi bien dans les rues encombrées que sur les pentes, grâce à sa légèreté et sa maniabilité exceptionnelles.
+                Respectueux des normes écologiques actuelles, il constitue un compagnon idéal pour les déplacements du quotidien.
+            </p>
+            <p id="description">
+                Avec le <b>Bike 1</b>, chaque trajet devient une expérience agréable et respectueuse de l’environnement.
+                Il incarne une mobilité responsable, combinant <b>élégance</b>, <b>performance</b> et <b>engagement</b> pour un avenir plus vert.
+            </p>
+        </div>
+    </section>
+    <script>
+        // Fonction pour appliquer des animations aux sections
+        window.onload = function () {
+            const sections = document.querySelectorAll("section");
+            sections.forEach((section, index) => {
+                setTimeout(() => {
+                    section.style.animation = "slideInLeft 1s forwards";
+                }, index * 500); // Animation décalée pour chaque section
+            });
+ 
+        };
+    </script>
+ 
+ <footer style="display: flex; justify-content: space-around; padding: 20px;">
+    <!-- Logo et Copyright -->
+    <div style="text-align: left;">
+        <img src="sticker smartbike.png" alt="Logo SmartBike" style="max-width: 100px;border-radius: 100%;">
+        <p style="margin-top: 10px; font-size: 14px;">&copy; 2025 SmartBike. Tous droits réservés.</p>
+    </div>
+
+    <!-- Contact -->
+    <div style="text-align: left;">
+        <h4>Contactez-nous</h4>
+        <p style="margin: 5px 0;">email@smartbike.fr</p>
+        <p style="margin: 5px 0;">01 23 45 67 89</p>
+        <p style="margin: 5px 0;">Paris, France</p>
+    </div>
+
+    <!-- Mentions légales -->
+    <div style="text-align: center;">
+        <h4>Légales</h4>
+        <p style="margin: 5px 0;">Mentions légales</p>
+        <p style="margin: 5px 0;">Conditions générales d'utilisation</p>
+    </div>
+</footer>
+
+<script>
+    
+    function showSubmenu() {
+        document.getElementById('tabBikes').style.display = 'block';
+    }
+
+    function hideSubmenu() {
+        document.getElementById('tabBikes').style.display = 'none';
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style contact off.css" rel="stylesheet">
+    <title>SmartBike - Contact</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="sticker smartbike.png" alt="Logo de SmartBike"></div>
+        <p><b>Pédalez l'avenir : puissance électrique, liberté infinie</b></p>
+        <nav>
+            <ul>
+                <li><a href="page off acceuil.html">Accueil</a></li>
+                <li onmouseover="showSubmenu()">
+                    <a href="javascript:void(0)" id="toggleBikes">Nos vélos</a>
+                    <div id="tabBikes" class="tab-content" onmouseout="hideSubmenu()">
+                        <a href="bike1 off.html" target="_blank">Bike 1</a>
+                        <a href="bike22 off.html" target="_blank">Bike 22</a>
+                        <a href="bike1st off.html" target="_blank">Bike 1st</a>
+                        <a href="bike5 off.html" target="_blank">Bike 5</a>
+                    </div>
+                </li>
+                <li><a href="a propos off.html">À propos</a></li>
+                <li><a href="contact off.html">Contact</a></li>
+                <li><a href="panier.html">Panier</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="contact-info">
+        <h1>Nos coordonnées</h1>
+        <ul>
+            <li>Adresse : Orly 4, 4 Avenue S, 94310 Paray-Vieille-Poste</li>
+            <li>Téléphone : 01.88.28.90.00</li>
+            <li>Adresse mail : <a href="mailto:smartbike@mail.fr">smartbike@mail.fr</a></li>
+        </ul>
+    </section>
+
+    <section id="contact-form">
+        <h1>Contactez-nous</h1>
+        <p class="contact">Merci de remplir le formulaire ci-dessous pour nous contacter.</p>
+        <form>
+            <label for="full-name">Nom *</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Entrez votre nom " required>
+            <label for="full-name">Prenom *</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Entrez votre prenom " required>
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="Entrez votre E-mail" required>
+            <label for="telephone">Téléphone *</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="Entrez votre numéro de téléphone" required>
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tapez votre message ici" required></textarea>
+            <button type="submit" onclick="alert('Merci, nous reviendrons vers vous dans les plus brefs délais.')">Envoyer</button>
+        </form>
+    </section>
+
+    <footer style="display: flex; justify-content: space-around; padding: 20px;">
+        <div style="text-align: left;">
+            <img src="sticker smartbike.png" alt="Logo SmartBike" style="max-width: 100px;border-radius: 100%;">
+            <p style="margin-top: 10px; font-size: 14px;">&copy; 2025 SmartBike. Tous droits réservés.</p>
+        </div>
+        <div style="text-align: left;">
+            <h4>Contactez-nous</h4>
+            <p style="margin: 5px 0;">email@smartbike.fr</p>
+            <p style="margin: 5px 0;">01 23 45 67 89</p>
+            <p style="margin: 5px 0;">Paris, France</p>
+        </div>
+        <div style="text-align: center;">
+            <h4>Légales</h4>
+            <p style="margin: 5px 0;">Mentions légales</p>
+            <p style="margin: 5px 0;">Conditions générales d'utilisation</p>
+        </div>
+    </footer>
+
+    <script>
+        function showSubmenu() { document.getElementById('tabBikes').style.display = 'block'; }
+        function hideSubmenu() { document.getElementById('tabBikes').style.display = 'none'; }
+    </script>
+</body>
+</html>

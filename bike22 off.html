@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style bike22 off.css" rel="stylesheet">
+    <title>SmartBike - Bike 22</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="sticker smartbike.png" alt="Logo de SmartBike"></div>
+        <p><b>Pédalez l'avenir : puissance électrique, liberté infinie</b></p>
+        <nav>
+            <ul>
+                <li><a href="page off acceuil.html">Accueil</a></li>
+                <li onmouseover="showSubmenu()">
+                    <a href="javascript:void(0)" id="toggleBikes">Nos vélos</a>
+                    <div id="tabBikes" class="tab-content" onmouseout="hideSubmenu()">
+                        <a href="bike1 off.html" target="_blank">Bike 1</a>
+                        <a href="bike22 off.html" target="_blank">Bike 22</a>
+                        <a href="bike1st off.html" target="_blank">Bike 1st</a>
+                        <a href="bike5 off.html" target="_blank">Bike 5</a>
+                    </div>
+                </li>
+                <li><a href="a propos off.html">À propos</a></li>
+                <li><a href="contact off.html">Contact</a></li>
+                <li><a href="panier.html">Panier</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+    <div class="content">
+        <section class="product-container">
+            <div class="image-container">
+                <img src="Bike 22.jpg" alt="Bike 22">
+            </div>
+            <div class="text-container">
+                <h2>Bike 22</h2>
+                <h3 style="color:black; font-size: 35px;">2600€</h3>
+                <div class="commander">
+                    <h2>Commander</h2>
+                    <form class="order-form" action="#" method="post">
+                        <label for="taille">Choisissez votre taille :</label>
+                        <select name="taille" id="taille">
+                            <option value="taille1">M</option>
+                            <option value="taille2">S</option>
+                            <option value="taille3">L</option>
+                            <option value="taille4">XL</option>
+                        </select>
+                        <label for="color">Choisissez votre couleur :</label>
+                        <select name="color" id="color">
+                            <option value="black">Noir</option>
+                            <option value="blue">Bleu</option>
+                            <option value="white">Blanc</option>
+                            <option value="vert">Vert</option>
+                        </select>
+                        <button type="submit">Ajouter au panier</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <section>
+        <h2 style="text-align: center;">Descriptions</h2>
+        <div class="description-box">
+            <p>
+                Le <b>Bike 22</b> marque une étape décisive dans l'évolution des vélos électriques. Pensé pour répondre aux attentes des amateurs de mobilité moderne, il incarne une nouvelle façon de se déplacer, mêlant performance, innovation et confort.
+            </p>
+            <p>
+                Équipé d'une batterie <em>lithium-ion de 500 Wh </em>, le <b> Bike 22</b> garantit une autonomie remarquable allant jusqu'à 90 km. Idéale pour les voyages urbains comme pour les aventures plus longues, cette batterie se recharge rapidement en seulement 3 à 4 heures, vous permettant de reprendre l'itinéraire sans contrainte.
+            </p>
+            <p>
+                Son moteur intégré de 350 W, positionné sur le moyeu arrière, offre une assistance électrique fluide et puissante. Que ce soit sur terrain plat ou en montée, le <b>Bike 22</b> assure une conduite agréable et sans effort.
+            </p>
+            <p>
+                Côté design, le cadre en carbone allie robustesse et légèreté, tandis que les lignes modernes et épurées confèrent à ce vélo une esthétique haut de gamme. Les tout-terrain de 28 pouces, associés à des pneus à suspensions avant, assurent une stabilité parfaite et un confort optimal, quelle que soit la route empruntée.
+            </p>
+            <p>
+                Technologiquement avancé, le <b>Bike 22</b> intègre un écran tactile intuitif et la connectivité Bluetooth, offrant une expérience connectée et personnalisée. Les freins à disque hydrauliques viennent compléter l'ensemble, garantissant une sécurité optimale dans toutes les conditions.
+            </p>
+            <p>
+                Respectueux de l'environnement et conçu pour durer, le <b>Bike 22</b> est bien plus qu'un vélo électrique : c'est une invitation à adopter une mobilité <b>responsable</b>, <b>élégante</b> et <b>performante</b>. Chaque trajet devient un moment de plaisir, alliant innovation et engagement pour un avenir plus vert.
+            </p>
+        </div>
+    </section>
+
+    <footer style="display: flex; justify-content: space-around; padding: 20px;">
+        <div style="text-align: left;">
+            <img src="sticker smartbike.png" alt="Logo SmartBike" style="max-width: 100px;border-radius: 100%;">
+            <p style="margin-top: 10px; font-size: 14px;">&copy; 2025 SmartBike. Tous droits réservés.</p>
+        </div>
+
+        <div style="text-align: left;">
+            <h4>Contactez-nous</h4>
+            <p style="margin: 5px 0;">email@smartbike.fr</p>
+            <p style="margin: 5px 0;">01 23 45 67 89</p>
+            <p style="margin: 5px 0;">Paris, France</p>
+        </div>
+
+        <div style="text-align: center;">
+            <h4>Légales</h4>
+            <p style="margin: 5px 0;">Mentions légales</p>
+            <p style="margin: 5px 0;">Conditions générales d'utilisation</p>
+        </div>
+    </footer>
+
+    <script>
+        function showSubmenu() {
+            document.getElementById('tabBikes').style.display = 'block';
+        }
+
+        function hideSubmenu() {
+            document.getElementById('tabBikes').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style bike1st off.css" rel="stylesheet">
+    <title>SmartBike - Bike 1st</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="sticker smartbike.png" alt="Logo de SmartBike"></div>
+        <p><b>Pédalez l'avenir : puissance électrique, liberté infinie</b></p>
+        <nav>
+            <ul>
+                <li><a href="page off acceuil.html">Accueil</a></li>
+                <li onmouseover="showSubmenu()">
+                    <a href="javascript:void(0)" id="toggleBikes">Nos vélos</a>
+                    <div id="tabBikes" class="tab-content" onmouseout="hideSubmenu()">
+                        <a href="bike1 off.html" target="_blank">Bike 1</a>
+                        <a href="bike22 off.html" target="_blank">Bike 22</a>
+                        <a href="bike1st off.html" target="_blank">Bike 1st</a>
+                        <a href="bike5 off.html" target="_blank">Bike 5</a>
+                    </div>
+                </li>
+                <li><a href="a propos off.html">À propos</a></li>
+                <li><a href="contact off.html">Contact</a></li>
+                <li><a href="panier.html">Panier</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+    <div class="content">
+        <section class="product-container">
+            <div class="image-container">
+                <img src="Bike 1st.jpg" alt="Bike 22">
+            </div>
+            <div class="text-container">
+                <h2>Bike 1st</h2>
+                <h3 style="color:black; font-size: 35px;">3600€</h3>
+                <div class="commander">
+                    <h2>Commander</h2>
+                    <form class="order-form" action="#" method="post">
+                        <label for="taille">Choisissez votre taille :</label>
+                        <select name="taille" id="taille">
+                            <option value="taille1">M</option>
+                            <option value="taille2">S</option>
+                            <option value="taille3">L</option>
+                            <option value="taille4">XL</option>
+                        </select>
+                        <label for="color">Choisissez votre couleur :</label>
+                        <select name="color" id="color">
+                            <option value="black">Noir</option>
+                            <option value="blue">Bleu</option>
+                            <option value="white">Blanc</option>
+                            <option value="vert">Vert</option>
+                        </select>
+                        <button type="submit">Ajouter au panier</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <section>
+        <h2 style="text-align: center;">Descriptions</h2>
+        <div class="description-box">
+            <p id="description">
+                Le <b>Bike 1st</b> redéfinit les standards des vélos électriques en combinant innovations technologiques et matériaux haut de gamme. Conçu pour ceux qui recherchent performance et modernité, il incarne une nouvelle ère de mobilité intelligente et connectée.
+            </p>
+            <p id="description">
+                Doté d'une batterie <em>lithium-ion de 600 Wh</em>, le <b>Bike 1st</b> offre une autonomie exceptionnelle allant jusqu'à 120 km. Rechargeable en seulement 3 heures, cette batterie de pointe assure une longévité impressionnante avec une durée de vie estimée à 4 ans.
+            </p>
+            <p id="description">
+                Son moteur central de 400 W, positionné au niveau du pédalier, garantit une assistance électrique puissante et équilibrée, idéale pour les déplacements urbains comme pour les parcours plus exigeants.
+            </p>
+            <p id="description">
+                Le cadre en titane, reconnu pour sa légèreté et sa robustesse, confère au <b>Bike 1st</b> une durabilité exceptionnelle tout en maintenant un design moderne et épuré. Les anti-crevaison de 28 pouces assurent fiabilité et sérénité, quel que soit le terrain, tandis que les suspensions avant et arrière offrent un confort inégalé, même sur les routes les plus irrégulières.
+            </p>
+            <p id="description">
+                Le <b>Bike 1st</b> intègre également des fonctionnalités connectées de pointe. Son écran OLED intuitif affiche en temps réel toutes les informations nécessaires, tandis que le GPS intégré et la connectivité IoT permettent un suivi précis et une expérience entièrement personnalisée. Les freins à disque hydrauliques viennent compléter cet ensemble pour une sécurité optimale.
+            </p>
+            <p id="description">
+                Fruit de 2,5 années de développement, le <b>Bike 1st</b> est bien plus qu'un simple vélo électrique : c'est une déclaration d'innovation et de durabilité. Avec lui, chaque trajet devient une aventure <b>technologique</b>, <b>élégante</b> et <b>respectueuse</b> de l'environnement.
+            </p>
+        </div>
+    </section>
+    
+    
+    <footer style="display: flex; justify-content: space-around; padding: 20px;">
+        <div style="text-align: left;">
+            <img src="sticker smartbike.png" alt="Logo SmartBike" style="max-width: 100px;border-radius: 100%;">
+            <p style="margin-top: 10px; font-size: 14px;">&copy; 2025 SmartBike. Tous droits réservés.</p>
+        </div>
+
+        <div style="text-align: left;">
+            <h4>Contactez-nous</h4>
+            <p style="margin: 5px 0;">email@smartbike.fr</p>
+            <p style="margin: 5px 0;">01 23 45 67 89</p>
+            <p style="margin: 5px 0;">Paris, France</p>
+        </div>
+
+        <div style="text-align: center;">
+            <h4>Légales</h4>
+            <p style="margin: 5px 0;">Mentions légales</p>
+            <p style="margin: 5px 0;">Conditions générales d'utilisation</p>
+        </div>
+    </footer>
+
+    <script>
+        function showSubmenu() {
+            document.getElementById('tabBikes').style.display = 'block';
+        }
+
+        function hideSubmenu() {
+            document.getElementById('tabBikes').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

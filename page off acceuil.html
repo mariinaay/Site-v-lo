@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style page off acceuil.css" rel="stylesheet">
+    <title>SmartBike - Accueil</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo"><img src="sticker smartbike.png" alt="Logo de SmartBike"></div>
+        <p><b>Pédalez l'avenir : puissance électrique, liberté infinie</b></p>
+        <nav>
+            <ul>
+                <li><a href="page off acceuil.html">Accueil</a></li>
+                <li onmouseover="showSubmenu()">
+                    <a href="javascript:void(0)" id="toggleBikes">Nos vélos</a>
+                    <div id="tabBikes" class="tab-content" onmouseout="hideSubmenu()">
+                        <a href="bike1 off.html" target="_blank">Bike 1</a>
+                        <a href="bike22 off.html" target="_blank">Bike 22</a>
+                        <a href="bike1st off.html" target="_blank">Bike 1st</a>
+                        <a href="bike5 off.html" target="_blank">Bike 5</a>
+                    </div>
+                </li>
+                <li><a href="a propos off.html">À propos</a></li>
+                <li><a href="contact off.html">Contact</a></li>
+                <li><a href="panier.html">Panier</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="bike5-image">
+        <img src="velo nature.jpg" alt="Découvrez le Bike 5 - La Révolution Hydrogène">
+        <div class="text-overlay">
+            <h2>Découvrez le Bike 5 - La Révolution Hydrogène</h2>
+            <p class="small-text">Déplacez-vous, où vous voulez, quand vous voulez, tout en respectant l'environnement.</p>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="carousel">
+            <div class="carousel-track">
+                <div class="carousel-item">
+                    <div class="product">
+                        <div class="product-content">
+                            <img src="bike 1.jpg" alt="Bike 1" class="product-img">
+                            <div class="product-details">
+                                <h3>Bike 1</h3>
+                                <p><b>Le début de l'innovation.</b></p>
+                                <div class="price">Achat au prix initial : 1000€</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product">
+                        <div class="product-content">
+                            <img src="bike 22.jpg" alt="Bike 22" class="product-img">
+                            <div class="product-details">
+                                <h3>Bike 22</h3>
+                                <p><b>L'évolution continue.</b></p>
+                                <div class="price">Achat au prix initial : 1800€</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product">
+                        <div class="product-content">
+                            <img src="bike 1st.jpg" alt="Bike 1st" class="product-img">
+                            <div class="product-details">
+                                <h3>Bike 1st</h3>
+                                <p><b>Une nouvelle génération.</b></p>
+                                <div class="price">Achat au prix initial : 2200€</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="product">
+                        <div class="product-content">
+                            <img src="bike 5.jpg" alt="Bike 5" class="product-img">
+                            <div class="product-details">
+                                <h3>Bike 5</h3>
+                                <p><b>La révolution hydrogène.</b></p>
+                                <div class="price">Achat au prix initial : 4500€</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-button prev">&#10094;</button>
+                <button class="carousel-button next">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <footer style="display: flex; justify-content: space-around; padding: 20px;">
+        <div style="text-align: left;">
+            <img src="sticker smartbike.png" alt="Logo SmartBike" style="max-width: 100px;border-radius: 100%;">
+            <p style="margin-top: 10px; font-size: 14px;">&copy; 2025 SmartBike. Tous droits réservés.</p>
+        </div>
+        <div style="text-align: left;">
+            <h4>Contactez-nous</h4>
+            <p style="margin: 5px 0;">email@smartbike.fr</p>
+            <p style="margin: 5px 0;">01 23 45 67 89</p>
+            <p style="margin: 5px 0;">Paris, France</p>
+        </div>
+        <div style="text-align: center;">
+            <h4>Légales</h4>
+            <p style="margin: 5px 0;">Mentions légales</p>
+            <p style="margin: 5px 0;">Conditions générales d'utilisation</p>
+        </div>
+    </footer>
+
+    <script>
+        const track = document.querySelector('.carousel-track');
+        const items = Array.from(track.children);
+        const prevButton = document.querySelector('.carousel-button.prev');
+        const nextButton = document.querySelector('.carousel-button.next');
+
+        let currentIndex = 0;
+
+        const updateCarousel = () => {
+            const offset = -currentIndex * 100;
+            track.style.transform = `translateX(${offset}%)`;
+        };
+
+        nextButton.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % items.length;
+            updateCarousel();
+        });
+
+        prevButton.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + items.length) % items.length;
+            updateCarousel();
+        });
+
+        function showSubmenu() {
+            document.getElementById('tabBikes').style.display = 'block';
+        }
+
+        function hideSubmenu() {
+            document.getElementById('tabBikes').style.display = 'none';
+        }
+    </script>
+</body>
+
+</html>
